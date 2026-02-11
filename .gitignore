@@ -1,0 +1,19 @@
+## Java build outputs
+/bin/
+/out/
+/target/
+
+## IDE project files
+.classpath
+.project
+.settings/
+.idea/
+*.iml
+.vscode/
+
+## OS / misc
+*.log
+*.tmp
+*.swp
+.DS_Store
+
